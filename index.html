@@ -23,7 +23,7 @@
   src="https://www.facebook.com/tr?id=2228659511226149&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
-  <title>متجر ليان - Layan's Beauty Shop</title>
+  <title>متجر ليان | مكياج أصلي في فلسطين | Layan's Beauty Shop</title>
 
   <link rel="icon" type="image/png" href="favicon-192.png?v=1" sizes="192x192">
   <link rel="shortcut icon" type="image/png" href="favicon-192.png?v=1">
@@ -193,7 +193,7 @@
     .menu-btn { display: none; }
 
     .category-nav { border-top: 1px solid var(--line); }
-    .category-nav-inner { display: flex; align-items: center; justify-content: center; gap: 4px; height: 50px; overflow-x: auto; scrollbar-width: none; }
+    .category-nav-inner { display: flex; align-items: center; justify-content: flex-start; gap: 4px; height: 50px; overflow-x: auto; scrollbar-width: none; }
     .category-nav-inner::-webkit-scrollbar { display: none; }
     .nav-link { position: relative; background: none; border: 0; cursor: pointer; padding: 0 14px; height: 50px; display: inline-flex; align-items: center; gap: 6px; font-size: .9rem; font-weight: 700; color: var(--ink); white-space: nowrap; transition: color .2s; }
     .nav-link::after { content: ''; position: absolute; bottom: -1px; right: 14px; left: 14px; height: 2px; background: var(--plum); transform: scaleX(0); transition: transform .3s var(--ease); }
@@ -1005,15 +1005,18 @@
         <div class="container category-nav-inner" id="category-nav">
           <button onclick="navigateTo('all')" data-page="all" class="nav-link">كل المنتجات</button>
           <span class="nav-sep"></span>
-          <button onclick="navigateTo('face')" data-page="face" class="nav-link">الوجه</button>
+          <button onclick="navigateTo('face')" data-page="face" class="nav-link">مكياج الوجه</button>
           <button onclick="navigateTo('lips')" data-page="lips" class="nav-link">الشفاه</button>
           <button onclick="navigateTo('eyes')" data-page="eyes" class="nav-link">العيون</button>
-          <button onclick="navigateTo('foundation')" data-page="foundation" class="nav-link">الأساس</button>
-          <button onclick="navigateTo('setting')" data-page="setting" class="nav-link">مثبتات</button>
+          <button onclick="navigateTo('foundation')" data-page="foundation" class="nav-link">الأساس والكونسيلر</button>
+          <button onclick="navigateTo('setting')" data-page="setting" class="nav-link">مثبتات وبودرة</button>
           <button onclick="navigateTo('packages')" data-page="packages" class="nav-link">البكجات</button>
           <button onclick="navigateTo('gifts')" data-page="gifts" class="nav-link">هدايا</button>
           <button onclick="navigateTo('nails')" data-page="nails" class="nav-link">أظافر</button>
-          <button onclick="navigateTo('accessories')" data-page="accessories" class="nav-link">اكسسوارات</button>
+          <button onclick="navigateTo('skincare')" data-page="skincare" class="nav-link">العناية بالبشرة</button>
+          <button onclick="navigateTo('body')" data-page="body" class="nav-link">العناية بالجسم</button>
+          <button onclick="navigateTo('fragrance')" data-page="fragrance" class="nav-link">العطور ومعطرات الجسم</button>
+          <button onclick="navigateTo('accessories')" data-page="accessories" class="nav-link">فرش وأدوات</button>
           <button onclick="navigateTo('sale')" data-page="sale" class="nav-link nav-sale sale-link hidden">العروض</button>
           <button onclick="navigateTo('brands')" data-page="brands" class="nav-link">الماركات</button>
           <span class="nav-sep"></span>
@@ -1038,15 +1041,18 @@
           <button onclick="navigateTo('all')" class="drawer-link">كل المنتجات <span class="nav-en">Shop All</span></button>
           <button onclick="navigateTo('sale')" class="drawer-link sale sale-link hidden">العروض <span class="nav-en">Sale</span></button>
           <p class="drawer-label">تسوقي حسب القسم</p>
-          <button onclick="navigateTo('face')" class="drawer-link">الوجه <span class="nav-en">Face</span></button>
+          <button onclick="navigateTo('face')" class="drawer-link">مكياج الوجه <span class="nav-en">Face Makeup</span></button>
           <button onclick="navigateTo('lips')" class="drawer-link">الشفاه <span class="nav-en">Lips</span></button>
           <button onclick="navigateTo('eyes')" class="drawer-link">العيون <span class="nav-en">Eyes</span></button>
-          <button onclick="navigateTo('foundation')" class="drawer-link">الأساس <span class="nav-en">Foundation</span></button>
-          <button onclick="navigateTo('setting')" class="drawer-link">مثبتات <span class="nav-en">Setting</span></button>
+          <button onclick="navigateTo('foundation')" class="drawer-link">الأساس والكونسيلر <span class="nav-en">Foundation &amp; Concealer</span></button>
+          <button onclick="navigateTo('setting')" class="drawer-link">مثبتات وبودرة <span class="nav-en">Setting</span></button>
           <button onclick="navigateTo('packages')" class="drawer-link">البكجات <span class="nav-en">Sets</span></button>
           <button onclick="navigateTo('gifts')" class="drawer-link">هدايا <span class="nav-en">Gifts</span></button>
           <button onclick="navigateTo('nails')" class="drawer-link">أظافر <span class="nav-en">Nails</span></button>
-          <button onclick="navigateTo('accessories')" class="drawer-link">اكسسوارات <span class="nav-en">Accessories</span></button>
+          <button onclick="navigateTo('skincare')" class="drawer-link">العناية بالبشرة <span class="nav-en">Skincare</span></button>
+          <button onclick="navigateTo('body')" class="drawer-link">العناية بالجسم <span class="nav-en">Body</span></button>
+          <button onclick="navigateTo('fragrance')" class="drawer-link">العطور ومعطرات الجسم <span class="nav-en">Fragrance</span></button>
+          <button onclick="navigateTo('accessories')" class="drawer-link">فرش وأدوات <span class="nav-en">Brushes &amp; Tools</span></button>
           <p class="drawer-label">تسوقي حسب الماركة</p>
           <button onclick="navigateTo('brands')" class="drawer-link" style="color:var(--plum);font-weight:700">كل الماركات <span class="nav-en">All Brands</span></button>
           <div id="drawer-brands"></div>
@@ -1169,7 +1175,7 @@
     </div>
 
     <main id="main-content" class="container">
-<section id="initial-products" class="section"><div class="section-head"><div><p class="eyebrow">New Arrivals</p><h2>وصل حديثاً</h2></div><a href="#all" onclick="navigateTo('all'); return false;" class="link-underline">عرض الكل</a></div><div class="product-grid"><a href="#product=lips:0799ceaf-4078-4766-8160-867f34b12c56" class="product-card"><div class="product-media"><img src="/api/photo/be99c50bb89d5bb4a89f9574" alt="ليكويد مات موس من هدى بيوتي" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">HUDA BEAUTY The Liquid Matte Mousse</p><h3 class="product-name">ليكويد مات موس من هدى بيوتي</h3><div class="product-price"><span class="price-now">₪120.0</span></div></div></a><a href="#product=face:202094d4-d0ea-4959-bb71-7940fc031c11" class="product-card"><div class="product-media"><img src="/api/photo/1bbdcc419a4c1c401b3f0dd6" alt="غسول الجسم بيجا فلور™ من سول دي جانيرو" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Sol de Janeiro Beija Flor™ Renewing Body Wash 🌸</p><h3 class="product-name">غسول الجسم بيجا فلور™ من سول دي جانيرو</h3><div class="product-price"><span class="price-now">₪50.0</span></div></div></a><a href="#product=eyes:299d1153-15eb-49e3-b187-04a16d7de8b7" class="product-card"><div class="product-media"><img src="/api/photo/669dfcc9f8154660338243e8" alt="سيروم تكثيف الحواجب من لونغ فور لاشز" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Long4Lashes Booster Eyebrow Serum </p><h3 class="product-name">سيروم تكثيف الحواجب من لونغ فور لاشز</h3><div class="product-price"><span class="price-now">₪130.0</span></div></div></a><a href="#product=eyes:d955b42f-c559-4285-9249-cb80e7e14069" class="product-card"><div class="product-media"><img src="/api/photo/c650ab20cb9b16461d19a2db" alt="سيروم الرموش إف إكس 5 باور فورمولا من لونغ 4 لاشز" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Long 4 Lashes FX5 Power Formula Eyelash Serum</p><h3 class="product-name">سيروم الرموش إف إكس 5 باور فورمولا من لونغ 4 لاشز</h3><div class="product-price"><span class="price-now">₪150.0</span></div></div></a><a href="#product=face:30be0ace-a33d-4eff-a2b7-a2ff59891d14" class="product-card"><div class="product-media"><img src="/api/photo/eca1b7ee212faa41bdcc5d12" alt="واقي شمس كلير فيس من نيوتروجينا" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Neutrogena Clear Face Sunscreen ☀️</p><h3 class="product-name">واقي شمس كلير فيس من نيوتروجينا</h3><div class="product-price"><span class="price-now">₪80.0</span></div></div></a><a href="#product=face:70f2d06b-73b3-44f6-9731-d5ee51f4678b" class="product-card"><div class="product-media"><img src="/api/photo/ad220d6a8c821aa702f24b43" alt="كريم ترطيب وإشراقة الوجه هايدرا برو جلو من كيكو ميلانو" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">KIKO Milano Hydra Pro Glow</p><h3 class="product-name">كريم ترطيب وإشراقة الوجه هايدرا برو جلو من كيكو ميلانو</h3><div class="product-price"><span class="price-now">₪170.0</span></div></div></a><a href="#product=face:35879ea8-30ed-41b7-8ea0-e2729e3cb7ed" class="product-card"><div class="product-media"><img src="/api/photo/1afee06e3ce65384cd465243" alt="مجموعة ميري مست هافز من ريل تكنيكس – 4 قطع " loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Real Techniques Merry Must-Haves Brush &amp; Sponge Set – 4 Piece Set</p><h3 class="product-name">مجموعة ميري مست هافز من ريل تكنيكس – 4 قطع </h3><div class="product-price"><span class="price-now">₪100.0</span></div></div></a><a href="#product=accessories:a2b5342b-92bf-457d-a6fb-49a466d612e7" class="product-card"><div class="product-media"><img src="/api/photo/b1965bb8a4a13228b5da3347" alt="طقم حقيبة مكياج وردية من هدى بيوتي" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">HUDA BEAUTY Pink Makeup Bag Set</p><h3 class="product-name">طقم حقيبة مكياج وردية من هدى بيوتي</h3><div class="product-price"><span class="price-now">₪120.0</span></div></div></a><a href="#product=lips:1efc4028-3706-4a1c-827e-6deea94844d2" class="product-card"><div class="product-media"><img src="/api/photo/21c5196d286f4e2c4a1be6ed" alt="قلم تحديد الشفاه من Maybelline" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Maybelline Lifter Liner™ Lip Liner with Hyaluronic Acid</p><h3 class="product-name">قلم تحديد الشفاه من Maybelline</h3><div class="product-price"><span class="price-now">₪45.0</span></div></div></a><a href="#product=face:c2635c54-3c21-44fe-bd0c-024fa907cd44" class="product-card"><div class="product-media"><img src="/api/photo/5365f3a89204267bd418d2d6" alt="كريم معالج للتجاعيد " loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Peter Thomas Roth Peptide Skinjection™ Moisture Infusion Cream 50 ml / 1.7 fl oz</p><h3 class="product-name">كريم معالج للتجاعيد </h3><div class="product-price"><span class="price-now">₪180.0</span></div></div></a></div></section>
+<section id="initial-products" class="section"><div class="section-head"><div><p class="eyebrow">New Arrivals</p><h2>وصل حديثاً</h2></div><a href="#all" onclick="navigateTo('all'); return false;" class="link-underline">عرض الكل</a></div><div class="product-grid"><a href="#product=lips:0799ceaf-4078-4766-8160-867f34b12c56" class="product-card"><div class="product-media"><img src="/api/photo/be99c50bb89d5bb4a89f9574" alt="ليكويد مات موس من هدى بيوتي" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">HUDA BEAUTY The Liquid Matte Mousse</p><h3 class="product-name">ليكويد مات موس من هدى بيوتي</h3><div class="product-price"><span class="price-now">₪120.0</span></div></div></a><a href="#product=body:202094d4-d0ea-4959-bb71-7940fc031c11" class="product-card"><div class="product-media"><img src="/api/photo/1bbdcc419a4c1c401b3f0dd6" alt="غسول الجسم بيجا فلور™ من سول دي جانيرو" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Sol de Janeiro Beija Flor™ Renewing Body Wash 🌸</p><h3 class="product-name">غسول الجسم بيجا فلور™ من سول دي جانيرو</h3><div class="product-price"><span class="price-now">₪50.0</span></div></div></a><a href="#product=eyes:299d1153-15eb-49e3-b187-04a16d7de8b7" class="product-card"><div class="product-media"><img src="/api/photo/669dfcc9f8154660338243e8" alt="سيروم تكثيف الحواجب من لونغ فور لاشز" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Long4Lashes Booster Eyebrow Serum </p><h3 class="product-name">سيروم تكثيف الحواجب من لونغ فور لاشز</h3><div class="product-price"><span class="price-now">₪130.0</span></div></div></a><a href="#product=eyes:d955b42f-c559-4285-9249-cb80e7e14069" class="product-card"><div class="product-media"><img src="/api/photo/c650ab20cb9b16461d19a2db" alt="سيروم الرموش إف إكس 5 باور فورمولا من لونغ 4 لاشز" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Long 4 Lashes FX5 Power Formula Eyelash Serum</p><h3 class="product-name">سيروم الرموش إف إكس 5 باور فورمولا من لونغ 4 لاشز</h3><div class="product-price"><span class="price-now">₪150.0</span></div></div></a><a href="#product=skincare:30be0ace-a33d-4eff-a2b7-a2ff59891d14" class="product-card"><div class="product-media"><img src="/api/photo/eca1b7ee212faa41bdcc5d12" alt="واقي شمس كلير فيس من نيوتروجينا" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Neutrogena Clear Face Sunscreen ☀️</p><h3 class="product-name">واقي شمس كلير فيس من نيوتروجينا</h3><div class="product-price"><span class="price-now">₪80.0</span></div></div></a><a href="#product=skincare:70f2d06b-73b3-44f6-9731-d5ee51f4678b" class="product-card"><div class="product-media"><img src="/api/photo/ad220d6a8c821aa702f24b43" alt="كريم ترطيب وإشراقة الوجه هايدرا برو جلو من كيكو ميلانو" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">KIKO Milano Hydra Pro Glow</p><h3 class="product-name">كريم ترطيب وإشراقة الوجه هايدرا برو جلو من كيكو ميلانو</h3><div class="product-price"><span class="price-now">₪170.0</span></div></div></a><a href="#product=accessories:35879ea8-30ed-41b7-8ea0-e2729e3cb7ed" class="product-card"><div class="product-media"><img src="/api/photo/1afee06e3ce65384cd465243" alt="مجموعة ميري مست هافز من ريل تكنيكس – 4 قطع " loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Real Techniques Merry Must-Haves Brush &amp; Sponge Set – 4 Piece Set</p><h3 class="product-name">مجموعة ميري مست هافز من ريل تكنيكس – 4 قطع </h3><div class="product-price"><span class="price-now">₪100.0</span></div></div></a><a href="#product=accessories:a2b5342b-92bf-457d-a6fb-49a466d612e7" class="product-card"><div class="product-media"><img src="/api/photo/b1965bb8a4a13228b5da3347" alt="طقم حقيبة مكياج وردية من هدى بيوتي" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">HUDA BEAUTY Pink Makeup Bag Set</p><h3 class="product-name">طقم حقيبة مكياج وردية من هدى بيوتي</h3><div class="product-price"><span class="price-now">₪120.0</span></div></div></a><a href="#product=lips:1efc4028-3706-4a1c-827e-6deea94844d2" class="product-card"><div class="product-media"><img src="/api/photo/21c5196d286f4e2c4a1be6ed" alt="قلم تحديد الشفاه من Maybelline" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Maybelline Lifter Liner™ Lip Liner with Hyaluronic Acid</p><h3 class="product-name">قلم تحديد الشفاه من Maybelline</h3><div class="product-price"><span class="price-now">₪45.0</span></div></div></a><a href="#product=skincare:c2635c54-3c21-44fe-bd0c-024fa907cd44" class="product-card"><div class="product-media"><img src="/api/photo/5365f3a89204267bd418d2d6" alt="كريم معالج للتجاعيد " loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Peter Thomas Roth Peptide Skinjection™ Moisture Infusion Cream 50 ml / 1.7 fl oz</p><h3 class="product-name">كريم معالج للتجاعيد </h3><div class="product-price"><span class="price-now">₪180.0</span></div></div></a></div></section>
     </main>
 
     <div id="product-modal" class="hidden" role="dialog" aria-modal="true" aria-label="تفاصيل المنتج">
@@ -1288,6 +1294,7 @@
           </div>
         </div>
         <div class="footer-bottom">
+          <a href="/shop/all" style="color:inherit">مكياج أصلي في فلسطين <span lang="en" dir="ltr">Original makeup in Palestine</span></a>
           <p>جميع الحقوق محفوظة © 2026 متجر ليان — جميع المنتجات أصلية 100%</p>
           <div class="pay-pills"><span>الدفع عند الاستلام</span><span>توصيل لكل فلسطين</span><span>أصلي 100%</span></div>
         </div>
@@ -1343,7 +1350,7 @@
     }
 
     let products = {
-      face: [], lips: [], eyes: [], foundation: [], setting: [], gifts: [], packages: [], nails: [], accessories: [], sale: []
+      face: [], lips: [], eyes: [], foundation: [], setting: [], gifts: [], packages: [], nails: [], accessories: [], skincare: [], body: [], fragrance: [], sale: []
     };
 
     // Shared delivery options — selected during checkout (shipping details step)
@@ -1427,38 +1434,13 @@
         if (!Array.isArray(data)) throw new Error('Invalid product catalogue');
         {
           const newProducts = {
-            face: [], lips: [], eyes: [], foundation: [], setting: [], gifts: [], packages: [], nails: [], accessories: [], sale: [], other: []
+            face: [], lips: [], eyes: [], foundation: [], setting: [], gifts: [], packages: [], nails: [], accessories: [], skincare: [], body: [], fragrance: [], sale: [], other: []
           };
 
-          function mapCategory(cat) {
-            if (!cat) return 'other';
-            const v = String(cat).trim().toLowerCase();
-            const direct = {
-              'face': 'face', 'الوجه': 'face',
-              'lips': 'lips', 'الشفاه': 'lips', 'الشَفاه': 'lips', 'شفاه': 'lips',
-              'eyes': 'eyes', 'العيون': 'eyes',
-              'foundation': 'foundation', 'الأساس': 'foundation', 'اساس': 'foundation',
-              'setting': 'setting', 'مثبتات': 'setting',
-              'gifts': 'gifts', 'هدايا': 'gifts',
-              'packages': 'packages', 'البكجات': 'packages', 'sets': 'packages',
-              'nails': 'nails', 'أظافر': 'nails', 'اظافر': 'nails', 'ناخن': 'nails',
-              'accessories': 'accessories', 'اكسسوارات': 'accessories', 'اكسسوار': 'accessories',
-              'sale': 'sale', 'مخفض': 'sale', 'تخفيض': 'sale'
-            };
-            if (direct[v]) return direct[v];
-            if (v.includes('شف') || v.includes('lip')) return 'lips';
-            if (v.includes('وجه') || v.includes('face')) return 'face';
-            if (v.includes('عين') || v.includes('عيون') || v.includes('eye')) return 'eyes';
-            if (v.includes('أساس') || v.includes('foundat') || v.includes('base')) return 'foundation';
-            if (v.includes('مثبت') || v.includes('setting')) return 'setting';
-            if (v.includes('هدية') || v.includes('gift')) return 'gifts';
-            if (v.includes('بكج') || v.includes('set')) return 'packages';
-            if (v.includes('أظافر') || v.includes('ظافر') || v.includes('nail')) return 'nails';
-            return 'other';
-          }
+          const { resolveCategory } = globalThis.BeautyCategories || await import('./category-rules.mjs');
 
           data.forEach(p => {
-            const key = mapCategory(p.category);
+            const key = resolveCategory(p);
             const target = newProducts[key] || newProducts.other;
             target.push({
               id: p.id,
@@ -1627,17 +1609,21 @@
     }
 
     const CATEGORY_META = [
-      { key: 'face', name: 'الوجه', nameEn: 'Face' },
-      { key: 'lips', name: 'الشفاه', nameEn: 'Lips' },
-      { key: 'eyes', name: 'العيون', nameEn: 'Eyes' },
-      { key: 'foundation', name: 'الأساس', nameEn: 'Foundation' },
-      { key: 'setting', name: 'مثبتات', nameEn: 'Setting' },
-      { key: 'packages', name: 'البكجات', nameEn: 'Sets' },
-      { key: 'gifts', name: 'هدايا', nameEn: 'Gifts' },
-      { key: 'nails', name: 'أظافر', nameEn: 'Nails' },
-      { key: 'accessories', name: 'اكسسوارات', nameEn: 'Accessories' },
-      { key: 'sale', name: 'مخفض', nameEn: 'Sale' }
-    ];
+  { key: 'face', name: 'مكياج الوجه', nameEn: 'Face Makeup' },
+  { key: 'foundation', name: 'الأساس والكونسيلر', nameEn: 'Foundation & Concealer' },
+  { key: 'lips', name: 'الشفاه', nameEn: 'Lips' },
+  { key: 'eyes', name: 'العيون', nameEn: 'Eyes' },
+  { key: 'setting', name: 'مثبتات وبودرة', nameEn: 'Setting Spray & Powder' },
+  { key: 'skincare', name: 'العناية بالبشرة', nameEn: 'Skincare' },
+  { key: 'body', name: 'العناية بالجسم', nameEn: 'Body Care' },
+  { key: 'fragrance', name: 'العطور ومعطرات الجسم', nameEn: 'Perfume & Fragrance' },
+  { key: 'packages', name: 'بكجات المكياج', nameEn: 'Makeup Sets' },
+  { key: 'gifts', name: 'هدايا', nameEn: 'Gifts' },
+  { key: 'nails', name: 'أظافر', nameEn: 'Nails' },
+  { key: 'accessories', name: 'فرش وأدوات', nameEn: 'Brushes & Tools' },
+  { key: 'sale', name: 'مخفض', nameEn: 'Sale' },
+  { key: 'other', name: 'منتجات أخرى', nameEn: 'More Products' }
+];
     const CATEGORY_KEYS = CATEGORY_META.map(c => c.key);
     function categoryMeta(key) {
       return CATEGORY_META.find(c => c.key === key) || { key, name: '', nameEn: '' };
@@ -1737,7 +1723,7 @@
     function applyProductSearch(inputId = 'product-search-input') {
       const input = document.getElementById(inputId) || document.getElementById('product-search-input');
       const query = input ? input.value : '';
-      const searchablePages = ['face', 'lips', 'eyes', 'foundation', 'setting', 'gifts', 'packages', 'nails', 'accessories', 'sale', 'all'];
+      const searchablePages = ['face', 'lips', 'eyes', 'foundation', 'setting', 'gifts', 'packages', 'nails', 'accessories', 'skincare', 'body', 'fragrance', 'other', 'sale', 'all'];
       if (!searchablePages.includes(currentPage)) navigateTo('all');
       productSearchQuery = query;
       resetProductPagination();
@@ -1816,10 +1802,13 @@
     }
 
     const PAGE_TITLES = {
-      home: 'متجر ليان', face: 'الوجه — متجر ليان', lips: 'الشفاه — متجر ليان',
+      home: "متجر ليان | مكياج أصلي في فلسطين | Layan's Beauty Shop", face: 'الوجه — متجر ليان', lips: 'الشفاه — متجر ليان',
       eyes: 'العيون — متجر ليان', foundation: 'الأساس — متجر ليان',
       setting: 'مثبتات — متجر ليان', gifts: 'هدايا — متجر ليان',
       packages: 'البكجات — متجر ليان', nails: 'أظافر — متجر ليان',
+      skincare: 'العناية بالبشرة — متجر ليان',
+      body: 'العناية بالجسم — متجر ليان',
+      fragrance: 'العطور ومعطرات الجسم — متجر ليان',
       accessories: 'اكسسوارات — متجر ليان', sale: 'عروض وتخفيضات — متجر ليان',
       all: 'كل المنتجات — متجر ليان', wishlist: 'المفضلة — متجر ليان',
       brands: 'الماركات — متجر ليان',
@@ -2372,10 +2361,7 @@
       const rvProducts = rv
         .filter(e => excludeId ? e.id !== String(excludeId) : true)
         .map(entry => {
-          const arr = products[entry.category];
-          if (!arr) return null;
-          const p = arr.find(x => String(x.id) === entry.id);
-          return p ? { ...p, _category: entry.category } : null;
+          return allCatalogueProducts().find(p => String(p.id) === String(entry.id)) || null;
         }).filter(Boolean);
       if (rvProducts.length < 2) return '';
       return renderCarouselSection('rv-carousel', 'Recently Viewed', 'شاهدتيها مؤخراً', rvProducts);
@@ -2403,7 +2389,11 @@
     }
 
     // ── Sort ──
-    let productSort = 'default';
+    let productSort = 'newest';
+    function productDate(product) {
+      const date = Date.parse(product.created_at);
+      return Number.isFinite(date) ? date : 0;
+    }
     function setSort(val) {
       productSort = val;
       resetProductPagination();
@@ -2412,9 +2402,10 @@
     function applySortFilter(arr) {
       let sorted = arr;
       const normalizedQuery = normalizeForSearch(productSearchQuery);
-      if (productSort === 'price_asc')       sorted = [...arr].sort((a,b) => a.price - b.price);
+      if (normalizedQuery && productSort === 'newest') sorted = [...arr].sort((a,b) => getProductSearchScore(b, normalizedQuery) - getProductSearchScore(a, normalizedQuery) || productDate(b) - productDate(a));
+      else if (productSort === 'price_asc')       sorted = [...arr].sort((a,b) => a.price - b.price);
       else if (productSort === 'price_desc') sorted = [...arr].sort((a,b) => b.price - a.price);
-      else if (productSort === 'newest')     sorted = [...arr].sort((a,b) => new Date(b.created_at||0) - new Date(a.created_at||0));
+      else if (productSort === 'newest')     sorted = [...arr].sort((a,b) => productDate(b) - productDate(a));
       else if (productSort === 'sale')       sorted = [...arr].sort((a,b) => (b.on_sale?1:0)-(a.on_sale?1:0));
       else if (normalizedQuery)              sorted = [...arr].sort((a,b) => getProductSearchScore(b, normalizedQuery) - getProductSearchScore(a, normalizedQuery));
       return [...sorted.filter(isProductAvailable), ...sorted.filter(p => !isProductAvailable(p))];
@@ -2539,7 +2530,7 @@
           </div>
           <div class="product-info">
             <p class="product-brand">${escapeHtml(brand || product.nameEn)}</p>
-            <h3 class="product-name" onclick="${open}">${escapeHtml(product.name)}</h3>
+            <h3 class="product-name"><a href="/shop/product/${encodeURIComponent(product.id)}" style="color:inherit;text-decoration:none" onclick="if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) { event.preventDefault(); ${open}; }">${escapeHtml(product.name)}</a></h3>
             ${shades.length > 1 ? `
               <div class="product-swatches">
                 ${shades.slice(0, 5).map(shade => {
@@ -2625,8 +2616,8 @@
         </button>`;
       }).join('');
 
-      const newArrivals = all.filter(p => p.created_at)
-        .sort((a, b) => new Date(b.created_at) - new Date(a.created_at)).slice(0, 12);
+      const newArrivals = all.filter(p => productDate(p) && isProductAvailable(p))
+        .sort((a, b) => productDate(b) - productDate(a)).slice(0, 12);
       const saleItems = all.filter(p => p.on_sale || p._category === 'sale');
       const available = all.filter(isProductAvailable);
       const seasonal = available.filter(p => WINTER_PATTERN.test(
@@ -2653,6 +2644,8 @@
             <div class="cat-tiles">${tiles}</div>
           </section>
 
+          ${renderCarouselSection('new-carousel', 'Just Dropped', 'وصل حديثاً', newArrivals, viewAll('all'))}
+
           ${winterItems.length ? `
             <section class="winter-band">
               <div class="winter-band-text">
@@ -2677,11 +2670,11 @@
               <div><p class="eyebrow">Winter Beauty Routine</p><h2>روتين المكياج والعناية في الشتاء</h2></div>
             </div>
             <div class="routine-grid">
-              <button class="routine-card c1" onclick="navigateTo('face')">
+              <button class="routine-card c1" onclick="navigateTo('skincare')">
                 <span class="routine-art" aria-hidden="true"><img class="routine-photo" src="routine-face.webp" alt="" width="800" height="630" loading="lazy" decoding="async"></span>
                 <h3>بشرة مرطّبة ومشرقة</h3>
                 <p>ابدئي بترطيب البشرة ولمسة إشراقة لأيام الشتاء.</p>
-                <span class="promo-cta">تسوقي الوجه</span>
+                <span class="promo-cta">تسوقي العناية بالبشرة</span>
               </button>
               <button class="routine-card c2" onclick="navigateTo('eyes')">
                 <span class="routine-art" aria-hidden="true"><img class="routine-photo" src="slide-photo-18.webp" alt="" width="560" height="627" loading="lazy" decoding="async"></span>
@@ -2698,7 +2691,6 @@
             </div>
           </section>
 
-          ${renderCarouselSection('new-carousel', 'Just Dropped', 'وصل حديثاً', newArrivals, viewAll('all'))}
 
           <section class="section">
             <div class="promo-grid">
@@ -3498,19 +3490,23 @@
       const mainContent = document.getElementById('main-content');
       switch (currentPage) {
         case 'home': mainContent.innerHTML = renderHomePage(); break;
-        case 'face': mainContent.innerHTML = renderCategoryPage('face', 'الوجه', 'Face'); break;
+        case 'face': mainContent.innerHTML = renderCategoryPage('face', 'مكياج الوجه', 'Face Makeup'); break;
         case 'lips': mainContent.innerHTML = renderCategoryPage('lips', 'الشفاه', 'Lips'); break;
         case 'eyes': mainContent.innerHTML = renderCategoryPage('eyes', 'العيون', 'Eyes'); break;
-        case 'foundation': mainContent.innerHTML = renderCategoryPage('foundation', 'الأساس', 'Foundation'); break;
-        case 'setting': mainContent.innerHTML = renderCategoryPage('setting', 'مثبتات', 'Setting'); break;
+        case 'foundation': mainContent.innerHTML = renderCategoryPage('foundation', 'الأساس والكونسيلر', 'Foundation & Concealer'); break;
+        case 'setting': mainContent.innerHTML = renderCategoryPage('setting', 'مثبتات وبودرة', 'Setting Spray & Powder'); break;
         case 'gifts': mainContent.innerHTML = renderCategoryPage('gifts', 'هدايا', 'Gifts'); break;
         case 'packages': mainContent.innerHTML = renderCategoryPage('packages', 'البكجات', 'Sets'); break;
         case 'custom': mainContent.innerHTML = renderCustomOrderPage(); break;
         case 'about': mainContent.innerHTML = renderAboutPage(); break;
         case 'cart': mainContent.innerHTML = renderCartPage(); break;
         case 'nails': mainContent.innerHTML = renderCategoryPage('nails', 'أظافر', 'Nails'); break;
-        case 'accessories': mainContent.innerHTML = renderCategoryPage('accessories', 'اكسسوارات', 'Accessories'); break;
+        case 'skincare': mainContent.innerHTML = renderCategoryPage('skincare', 'العناية بالبشرة', 'Skincare'); break;
+        case 'body': mainContent.innerHTML = renderCategoryPage('body', 'العناية بالجسم', 'Body Care'); break;
+        case 'fragrance': mainContent.innerHTML = renderCategoryPage('fragrance', 'العطور ومعطرات الجسم', 'Perfume & Fragrance'); break;
+        case 'accessories': mainContent.innerHTML = renderCategoryPage('accessories', 'فرش وأدوات', 'Brushes & Tools'); break;
         case 'sale': mainContent.innerHTML = renderSalePage(); break;
+        case 'other': mainContent.innerHTML = renderCategoryPage('other', 'منتجات أخرى', 'More Products'); break;
         case 'all': mainContent.innerHTML = renderAllProductsPage(); break;
         case 'wishlist': mainContent.innerHTML = renderWishlistPage(); break;
         case 'brands': mainContent.innerHTML = renderBrandsPage(); break;
@@ -3575,7 +3571,7 @@
       if (sepIdx === -1) return null;
       const category = raw.slice(0, sepIdx);
       const id = raw.slice(sepIdx + 1);
-      const validCategory = ['face','lips','eyes','foundation','setting','gifts','packages','nails','accessories','sale','all'].includes(category);
+      const validCategory = ['face','lips','eyes','foundation','setting','gifts','packages','nails','accessories','skincare','body','fragrance','sale','other','all'].includes(category);
       return { category, id, page: validCategory ? category : 'home' };
     }
 
@@ -3591,7 +3587,7 @@
       if (hero) hero.style.display = (effectivePage === 'home') ? '' : 'none';
       const main = document.getElementById('main-content');
       if (!main) return;
-      const isCategory = ['face','lips','eyes','foundation','setting','gifts','packages','nails','accessories','sale','all'].includes(effectivePage);
+      const isCategory = ['face','lips','eyes','foundation','setting','gifts','packages','nails','accessories','skincare','body','fragrance','other','sale','all'].includes(effectivePage);
       if (isCategory || effectivePage === 'home') {
         main.innerHTML = `<div class="fade-in section">${renderSkeletonGrid(8)}</div>`;
       }
@@ -3612,8 +3608,8 @@
       const loader = document.getElementById('initial-loader');
       if (loader) loader.style.display = 'none';
       if (deepLink) {
-        const productExists = (products[deepLink.category] || []).some(p => p.id === deepLink.id);
-        if (productExists) openProductModal(deepLink.id, deepLink.category);
+        const product = allCatalogueProducts().find(p => String(p.id) === String(deepLink.id));
+        if (product) openProductModal(product.id, product._category);
       }
     }
 
