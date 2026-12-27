@@ -855,6 +855,66 @@
     .hidden { display: none !important; }
     #mobile-menu.hidden { display: block !important; }
     #mobile-menu.hidden .drawer { visibility: hidden; transition: transform .38s var(--ease), visibility 0s linear .38s; }
+
+    /* Photographic New Year campaign, original pink and burgundy identity. */
+    .ny-hero { position:relative; isolation:isolate; overflow:hidden; min-height:620px; background:#510a29; color:#fff5f9; }
+    .ny-campaign-photos { position:absolute; top:0; bottom:0; left:0; width:57%; z-index:-3; background:#4b0b26; }
+    .ny-campaign-photos img { position:absolute; inset:0; width:100%; height:100%; display:block; object-fit:cover; object-position:50% 28%; opacity:0; transition:opacity .5s ease; }
+    .ny-campaign-photos img.is-active { opacity:1; }
+    @media(prefers-reduced-motion:reduce) { .ny-campaign-photos img { transition:none; } }
+    .ny-photo-shade { position:absolute; inset:0; z-index:-2; background:linear-gradient(90deg,transparent 25%,#510a2911 38%,#510a29aa 51%,#510a29 60%); }
+    .ny-hero-copy { max-width:1320px; margin:auto; padding:58px 5% 42px; }
+    .ny-copy-inner { width:43%; max-width:475px; text-align:center; }
+    .ny-eyebrow { font-size:.62rem; font-weight:700; letter-spacing:.21em; color:#eeb9cc; }
+    .ny-occasion { display:inline-block; padding-bottom:10px; border-bottom:1px solid #e4a4bd55; }
+    .ny-script { font:italic 400 clamp(2rem,3.7vw,3.4rem)/1.08 'Cormorant Garamond',Georgia,serif; color:#ffdeea; margin:21px 0 16px; letter-spacing:-.035em; }
+    .ny-hero h1 { font-family:'Tajawal',system-ui,sans-serif; font-size:clamp(1.5rem,2.45vw,2.35rem); line-height:1.45; font-weight:500; margin:0 0 17px; color:#fff1f6; }
+    .ny-offer { display:flex; direction:ltr; align-items:flex-start; justify-content:center; gap:5px; margin:10px 0 12px; color:#ffe0ed; }
+    .ny-offer>strong { font:700 clamp(6rem,9.5vw,9rem)/.85 'Tajawal',system-ui,sans-serif; letter-spacing:-.075em; }
+    .ny-offer-side { font:400 clamp(2rem,3vw,3rem)/1 'Tajawal',system-ui,sans-serif; padding-top:4px; }
+    .ny-offer-side b { font-weight:400; }
+    .ny-offer-side small { display:block; font:500 .58rem/1.3 system-ui,sans-serif; letter-spacing:.15em; margin-top:9px; }
+    .ny-intro { color:#f6cadb; font-size:.88rem; line-height:1.7; margin:0 0 22px; }
+    .ny-actions { display:flex; justify-content:center; gap:22px; align-items:center; }
+    .ny-actions .btn { min-height:47px; border-radius:999px; padding:13px 27px; background:#ffd8e7; border:1px solid #ffd8e7; color:#6d123b; font-size:.87rem; gap:25px; box-shadow:0 5px 22px #31091a22; }
+    .ny-actions .btn:hover { background:#fff1f6; border-color:#fff1f6; transform:translateY(-2px); }
+    .ny-link { font:inherit; font-size:.74rem; color:#f2c1d4; border:0; background:none; cursor:pointer; padding:8px 0; text-decoration:underline; text-underline-offset:5px; }
+    .ny-fine { font-size:.63rem; color:#cf96ac; margin:18px auto 0; line-height:1.8; max-width:320px; }
+    .ny-countdown-strip { max-width:360px; margin:24px auto 0; border-top:1px solid #e3a3bd33; padding-top:16px; display:flex; gap:14px; align-items:center; justify-content:center; }
+    .ny-countdown-strip>span { font-size:.69rem; color:#e9b3c7; }
+    .ny-clock { font-size:1.12rem; line-height:1.2; font-weight:700; letter-spacing:.08em; font-variant-numeric:tabular-nums; color:#ffe9f2; }
+    .ny-next { font-size:.62rem; margin:6px 0 0; color:#d39ab0; }
+    .ny-schedule { padding:20px max(4vw,calc((100vw - 1240px)/2)); background:#fff3f8; border-bottom:1px solid #f1dbe4; display:grid; grid-template-columns:1.15fr repeat(3,1fr); align-items:center; gap:16px; }
+    .ny-schedule .ny-eyebrow { color:#b97190; font-size:.48rem; letter-spacing:.16em; }
+    .ny-schedule h2 { margin:4px 0 1px; font-size:1.05rem; color:#7b1040; }
+    .ny-schedule-title p { margin:0; font-size:.59rem; color:#aa7a8e; }
+    .ny-phase { display:flex; align-items:center; gap:12px; padding:11px 14px; border-right:1px solid #efd1de; opacity:.65; }
+    .ny-phase.is-current { opacity:1; }
+    .ny-phase>strong { font:700 2rem/1 'Tajawal',system-ui,sans-serif; white-space:nowrap; direction:ltr; color:#9b5372; }
+    .ny-phase.is-current>strong { color:#7b1040; }
+    .ny-phase>strong>span { font-size:.8rem; }
+    .ny-phase b { display:block; font-size:.72rem; font-weight:600; color:#7b3150; margin-bottom:4px; }
+    .ny-phase div>span { display:block; font-size:.6rem; color:#a5788b; line-height:1.65; }
+    #sale-price-update { padding:12px; background:#fff0f5; color:#7b1040; border-radius:8px; }
+    @media(min-width:1500px) { .ny-hero-copy{padding-inline:1%}.ny-copy-inner{width:42%}.ny-hero{min-height:660px} }
+    @media(max-width:1000px) and (min-width:641px) { .ny-hero{min-height:580px}.ny-hero-copy{padding:40px 4% 35px}.ny-copy-inner{width:48%}.ny-script{font-size:2.55rem}.ny-hero h1{font-size:1.65rem}.ny-offer>strong{font-size:6.6rem}.ny-offer-side{font-size:2.2rem}.ny-actions{gap:16px}.ny-actions .btn{padding:12px 21px;gap:18px}.ny-schedule{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ny-schedule-title{grid-column:1/-1;text-align:center}.ny-phase{padding:10px}.ny-phase div>span{font-size:.58rem} }
+    @media(max-width:640px) {
+      .ny-hero{min-height:0;padding-top:245px;background:#5d0b31}
+      .ny-campaign-photos{height:365px;bottom:auto;width:100%}
+      .ny-campaign-photos img{object-position:50% 25%;object-fit:cover}
+      .ny-photo-shade{background:linear-gradient(180deg,transparent 145px,#5d0b3133 210px,#5d0b31 330px)}
+      .ny-hero-copy{padding:10px 24px 29px;position:relative}
+      .ny-copy-inner{width:100%;max-width:420px;margin:auto}
+      .ny-eyebrow{font-size:.52rem;letter-spacing:.17em}
+      .ny-occasion{padding-bottom:7px}
+      .ny-script{font-size:2.45rem;margin:15px 0 8px;line-height:1.05}
+      .ny-hero h1{font-size:1.32rem;margin-bottom:15px}
+      .ny-offer{margin:0 0 11px}.ny-offer>strong{font-size:5.3rem}.ny-offer-side{font-size:1.9rem;padding-top:3px}.ny-offer-side small{font-size:.5rem;margin-top:7px}
+      .ny-intro{font-size:.78rem;margin-bottom:17px}.ny-actions{gap:19px}.ny-actions .btn{min-height:44px;font-size:.82rem;padding:11px 22px;gap:22px}.ny-link{font-size:.67rem}
+      .ny-fine{font-size:.58rem;margin-top:14px;max-width:310px}.ny-countdown-strip{margin-top:19px;padding-top:14px;max-width:310px}.ny-countdown-strip>span{font-size:.64rem}.ny-clock{font-size:1rem}.ny-next{font-size:.59rem}
+      .ny-schedule{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:19px 10px 16px;text-align:center}.ny-schedule-title{grid-column:1/-1;margin-bottom:12px}.ny-schedule h2{font-size:1rem}.ny-schedule-title p{font-size:.57rem}
+      .ny-phase{flex-direction:column;gap:7px;padding:5px 7px}.ny-phase:last-child{border-left:0}.ny-phase>strong{font-size:1.85rem}.ny-phase b{font-size:.62rem;margin-bottom:4px}.ny-phase div>span{font-size:.53rem;line-height:1.8}
+    }
   </style>
 
   <!-- Structured data: helps search engines and AI assistants understand and cite this store -->
@@ -949,7 +1009,7 @@
   <div class="app-wrapper">
     <div class="announce" role="region" aria-label="عروض المتجر">
       <div class="announce-inner" id="announce">
-        <p class="announce-msg active"><span class="snow-ico"></span><span>الشتاء هنا · <strong>مختارات الشتاء</strong> وصلت المتجر</span></p>
+        <button class="announce-msg active" onclick="navigateTo('all')"><span aria-hidden="true">✦</span><span data-sale-announcement>احتفال رأس السنة · تسوقي كل المنتجات</span></button>
         <button type="button" class="announce-msg" style="cursor:pointer" onclick="showGiftPopup()"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg><span>اطلبي بـ <strong>₪600+</strong> واحصلي على حقيبة Huda Beauty مجاناً</span></button>
         <p class="announce-msg"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>منتجات <strong>أصلية 100%</strong> من المواقع الرسمية للعلامات التجارية</span></p>
         <p class="announce-msg"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span><strong>استلام مجاني</strong> من جامعة القدس - أبو ديس · توصيل لكل فلسطين</span></p>
@@ -1071,86 +1131,29 @@
 
 
     <div id="hero-slideshow">
-     <div class="hero-stage" aria-roledescription="carousel">
-      <div class="snow-fall" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="hero-slide hero-scene active" id="hero-slide-0">
-        <div class="scene-collage" aria-hidden="true"><img src="hero-collage-1.webp" alt="" width="480" height="960" decoding="async"><img src="slide-photo-19.webp" alt="" width="560" height="995" decoding="async"><img src="hero-collage-3.webp" alt="" width="480" height="960" decoding="async"><img src="hero-collage-4.webp" alt="" width="480" height="960" decoding="async"><img src="hero-collage-5.webp" alt="" width="480" height="960" decoding="async"><img class="m-show m-only" src="routine-face.webp" alt="" width="800" height="630" fetchpriority="high" decoding="async"></div>
-        <div class="hero-slide-overlay"></div>
-        <svg class="hero-art" viewBox="0 0 640 470" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g id="scene-art">
-          <use href="#winter-flake" x="40" y="60" width="50" height="50" style="color:#FBE1E9" class="float f1"/>
-          <use href="#winter-flake" x="540" y="70" width="40" height="40" style="color:#F9D0DC" class="float f2"/>
-          <use href="#winter-flake" x="440" y="150" width="32" height="32" style="color:#F9D0DC" class="float f3"/>
-          <use href="#winter-flake" x="200" y="40" width="28" height="28" style="color:#F9D0DC" class="float f2"/>
-          <use href="#winter-bonfire" x="119" y="223" width="260" height="228"/>
-          <svg x="378" y="258" width="170" height="190" viewBox="0 0 170 190"><use href="#winter-cocoa"/><g class="steam" fill="none" stroke="#f9e9dc" stroke-width="2" stroke-linecap="round"><path d="M58 62 c-12 -12 10 -20 -2 -36"/><path d="M80 60 c-12 -12 10 -22 -2 -40"/><path d="M102 62 c-12 -12 10 -20 -2 -36"/></g></svg>
-
-
-          <use href="#winter-flake" x="470" y="430" width="34" height="34" style="color:#F9D0DC" transform="rotate(-25 487 447)"/>
-          <use href="#winter-flake" x="150" y="436" width="28" height="28" style="color:#F9D0DC" transform="rotate(70 164 450)"/>
-        </g></svg>
-        <svg class="hero-art-m" viewBox="45 150 520 320" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><use href="#scene-art"/></svg>
-        <div class="hero-caption">
-          <span class="hero-eyebrow" dir="ltr">The Winter Edit</span>
-          <h1>دفء الشتاء <em>ولمسات الجمال</em></h1>
-          <p>أجواء كاكاو دافئ وثلج، مع ألوان توتية وعناية مرطّبة لأيام البرد.</p>
-          <button class="hero-caption-btn" onclick="shopWinterPicks()">تسوّقي مختارات الشتاء <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        </div>
+    <section class="ny-hero" id="new-year-campaign" aria-labelledby="ny-title">
+      <div class="ny-campaign-photos" aria-hidden="true">
+        <img class="ny-portrait is-active" data-campaign-photo="0" src="new-year-beauty-portrait.webp" alt="" width="638" height="1200" fetchpriority="high" decoding="async">
       </div>
-      <div class="hero-slide" id="hero-slide-1" inert>
-        <div class="scene-collage" aria-hidden="true"><img data-src="slide-photo-13.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-15.webp" alt="" width="560" height="800" decoding="async"><img class="m-show" data-src="slide-photo-21.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-5.webp" alt="" width="560" height="800" decoding="async"></div>
-        <div class="hero-slide-overlay"></div>
-        <div class="hero-caption">
-          <span class="hero-eyebrow" dir="ltr">100% Authentic Beauty</span>
-          <h2>أفضل منتجات الميك اب الأصلية</h2>
-          <p>ارتقي بروتينك اليومي مع أشهر الماركات العالمية، مشتراة مباشرة من مصادرها الرسمية.</p>
-          <button class="hero-caption-btn" onclick="navigateTo('all')">تسوقي الآن <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        </div>
-      </div>
-      <div class="hero-slide" id="hero-slide-2" inert>
-        <div class="scene-collage" aria-hidden="true"><img data-src="slide-photo-20.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-6.webp" alt="" width="560" height="800" decoding="async"><img class="m-show" data-src="slide-photo-23.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-2.webp" alt="" width="560" height="800" decoding="async"></div>
-        <div class="hero-slide-overlay"></div>
-        <div class="hero-caption">
-          <span class="hero-eyebrow" dir="ltr">The Lip Edit</span>
-          <h2>مجموعة الشفاه</h2>
-          <p>ألوان جريئة وأنيقة لكل إطلالة — من الجلوس إلى المات.</p>
-          <button class="hero-caption-btn" onclick="navigateTo('lips')">اكتشفي المجموعة <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        </div>
-      </div>
-      <div class="hero-slide" id="hero-slide-3" inert>
-        <div class="scene-collage" aria-hidden="true"><img class="m-show" data-src="slide-photo-22.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-18.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-24.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-16.webp" alt="" width="560" height="800" decoding="async"></div>
-        <div class="hero-slide-overlay"></div>
-        <div class="hero-caption">
-          <span class="hero-eyebrow" dir="ltr">Eyes on You</span>
-          <h2>مكياج العيون</h2>
-          <p>أبرزي جمالك مع تشكيلتنا المميزة من الماسكارا والباليتات.</p>
-          <button class="hero-caption-btn" onclick="navigateTo('eyes')">تسوقي الآن <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        </div>
-      </div>
-      <div class="hero-slide" id="hero-slide-4" inert>
-        <div class="scene-collage" aria-hidden="true"><img data-src="slide-photo-19.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-17.webp" alt="" width="560" height="800" decoding="async"><img data-src="slide-photo-14.webp" alt="" width="560" height="800" decoding="async"><img class="m-show" data-src="slide-photo-24.webp" alt="" width="560" height="800" decoding="async"></div>
-        <div class="hero-slide-overlay"></div>
-        <div class="hero-caption">
-          <span class="hero-eyebrow" dir="ltr">Gifting</span>
-          <h2>هدية لمن تحبين</h2>
-          <p>فاجئي من تحبين بهدية تليق بها، مع تغليف هدية أنيق.</p>
-          <button class="hero-caption-btn" onclick="navigateTo('gifts')">اكتشفي الهدايا <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        </div>
-      </div>
-      <div class="hero-controls">
-        <div class="hero-dots" id="hero-dots"></div>
-        <div style="display:flex;gap:8px">
-          <button class="hero-arrow prev" onclick="heroMove(-1)" aria-label="السابق">
-            <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-          <button class="hero-arrow next" onclick="heroMove(1)" aria-label="التالي">
-            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
-          </button>
-          <button class="hero-pause" id="hero-pause-btn" aria-pressed="false" onclick="heroTogglePause()" aria-label="إيقاف مؤقت">
-            <svg id="hero-pause-icon" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-          </button>
-        </div>
-      </div>
-     </div>
+      <div class="ny-photo-shade" aria-hidden="true"></div>
+      <div class="ny-hero-copy"><div class="ny-copy-inner">
+        <span class="ny-eyebrow ny-occasion" dir="ltr">LAYAN'S BEAUTY · THE NEW YEAR SALE</span>
+        <p class="ny-script" dir="ltr">A beautiful<br>new beginning.</p>
+        <h1 id="ny-title">سنة جديدة، وجمال على ذوقكِ.</h1>
+        <div class="ny-offer"><strong data-sale-percent>—</strong><div class="ny-offer-side"><b>%</b><small>OFF</small></div></div>
+        <p class="ny-intro" data-sale-label>خصم رأس السنة على كل المنتجات</p>
+        <div class="ny-actions"><button class="btn btn-plum btn-lg" onclick="navigateTo('all')">تسوقي الآن <span aria-hidden="true">←</span></button><button class="ny-link" onclick="document.getElementById('sale-schedule').scrollIntoView({behavior:'smooth'})">تفاصيل العرض</button></div>
+        <div class="ny-countdown-strip"><span data-sale-countdown-label>الخصم الحالي ينتهي خلال</span><div class="ny-clock" data-sale-countdown dir="ltr" role="timer" aria-label="الوقت المتبقي للمرحلة الحالية">—</div></div>
+        <p class="ny-next" data-sale-next>الأسعار تتحدث تلقائياً</p>
+        <p class="ny-fine">الخصم تلقائي، بدون كود. يشمل المنتجات المخفّضة.<br>لا يشمل التوصيل وتغليف الهدايا.</p>
+      </div></div>
+    </section>
+    <section class="ny-schedule" id="sale-schedule" aria-label="مواعيد خصومات رأس السنة">
+      <div class="ny-schedule-title"><span class="ny-eyebrow" dir="ltr">THE EARLIER, THE BETTER</span><h2>تسوّقي أبكر، وفّري أكثر</h2><p>كل المواعيد بتوقيت فلسطين</p></div>
+      <div class="ny-phase" data-sale-phase="15"><strong>15<span>%</span></strong><div><b>البداية الأقوى</b><span>حتى 28 ديسمبر، 5:18:59 مساءً</span></div></div>
+      <div class="ny-phase" data-sale-phase="13"><strong>13<span>%</span></strong><div><b>الفرصة الثانية</b><span>حتى 29 ديسمبر، 5:18:59 مساءً</span></div></div>
+      <div class="ny-phase" data-sale-phase="10"><strong>10<span>%</span></strong><div><b>ختام السنة</b><span>حتى بداية 1 يناير 2027</span></div></div>
+    </section>
 
     <section class="value-strip" id="value-strip" aria-label="مزايا المتجر">
       <div class="container value-strip-inner">
@@ -1175,7 +1178,7 @@
     </div>
 
     <main id="main-content" class="container">
-<section id="initial-products" class="section"><div class="section-head"><div><p class="eyebrow">New Arrivals</p><h2>وصل حديثاً</h2></div><a href="#all" onclick="navigateTo('all'); return false;" class="link-underline">عرض الكل</a></div><div class="product-grid"><a href="#product=lips:0799ceaf-4078-4766-8160-867f34b12c56" class="product-card"><div class="product-media"><img src="/api/photo/be99c50bb89d5bb4a89f9574" alt="ليكويد مات موس من هدى بيوتي" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">HUDA BEAUTY The Liquid Matte Mousse</p><h3 class="product-name">ليكويد مات موس من هدى بيوتي</h3><div class="product-price"><span class="price-now">₪120.0</span></div></div></a><a href="#product=body:202094d4-d0ea-4959-bb71-7940fc031c11" class="product-card"><div class="product-media"><img src="/api/photo/1bbdcc419a4c1c401b3f0dd6" alt="غسول الجسم بيجا فلور™ من سول دي جانيرو" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Sol de Janeiro Beija Flor™ Renewing Body Wash 🌸</p><h3 class="product-name">غسول الجسم بيجا فلور™ من سول دي جانيرو</h3><div class="product-price"><span class="price-now">₪50.0</span></div></div></a><a href="#product=eyes:299d1153-15eb-49e3-b187-04a16d7de8b7" class="product-card"><div class="product-media"><img src="/api/photo/669dfcc9f8154660338243e8" alt="سيروم تكثيف الحواجب من لونغ فور لاشز" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Long4Lashes Booster Eyebrow Serum </p><h3 class="product-name">سيروم تكثيف الحواجب من لونغ فور لاشز</h3><div class="product-price"><span class="price-now">₪130.0</span></div></div></a><a href="#product=eyes:d955b42f-c559-4285-9249-cb80e7e14069" class="product-card"><div class="product-media"><img src="/api/photo/c650ab20cb9b16461d19a2db" alt="سيروم الرموش إف إكس 5 باور فورمولا من لونغ 4 لاشز" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Long 4 Lashes FX5 Power Formula Eyelash Serum</p><h3 class="product-name">سيروم الرموش إف إكس 5 باور فورمولا من لونغ 4 لاشز</h3><div class="product-price"><span class="price-now">₪150.0</span></div></div></a><a href="#product=skincare:30be0ace-a33d-4eff-a2b7-a2ff59891d14" class="product-card"><div class="product-media"><img src="/api/photo/eca1b7ee212faa41bdcc5d12" alt="واقي شمس كلير فيس من نيوتروجينا" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Neutrogena Clear Face Sunscreen ☀️</p><h3 class="product-name">واقي شمس كلير فيس من نيوتروجينا</h3><div class="product-price"><span class="price-now">₪80.0</span></div></div></a><a href="#product=skincare:70f2d06b-73b3-44f6-9731-d5ee51f4678b" class="product-card"><div class="product-media"><img src="/api/photo/ad220d6a8c821aa702f24b43" alt="كريم ترطيب وإشراقة الوجه هايدرا برو جلو من كيكو ميلانو" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">KIKO Milano Hydra Pro Glow</p><h3 class="product-name">كريم ترطيب وإشراقة الوجه هايدرا برو جلو من كيكو ميلانو</h3><div class="product-price"><span class="price-now">₪170.0</span></div></div></a><a href="#product=accessories:35879ea8-30ed-41b7-8ea0-e2729e3cb7ed" class="product-card"><div class="product-media"><img src="/api/photo/1afee06e3ce65384cd465243" alt="مجموعة ميري مست هافز من ريل تكنيكس – 4 قطع " loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Real Techniques Merry Must-Haves Brush &amp; Sponge Set – 4 Piece Set</p><h3 class="product-name">مجموعة ميري مست هافز من ريل تكنيكس – 4 قطع </h3><div class="product-price"><span class="price-now">₪100.0</span></div></div></a><a href="#product=accessories:a2b5342b-92bf-457d-a6fb-49a466d612e7" class="product-card"><div class="product-media"><img src="/api/photo/b1965bb8a4a13228b5da3347" alt="طقم حقيبة مكياج وردية من هدى بيوتي" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">HUDA BEAUTY Pink Makeup Bag Set</p><h3 class="product-name">طقم حقيبة مكياج وردية من هدى بيوتي</h3><div class="product-price"><span class="price-now">₪120.0</span></div></div></a><a href="#product=lips:1efc4028-3706-4a1c-827e-6deea94844d2" class="product-card"><div class="product-media"><img src="/api/photo/21c5196d286f4e2c4a1be6ed" alt="قلم تحديد الشفاه من Maybelline" loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Maybelline Lifter Liner™ Lip Liner with Hyaluronic Acid</p><h3 class="product-name">قلم تحديد الشفاه من Maybelline</h3><div class="product-price"><span class="price-now">₪45.0</span></div></div></a><a href="#product=skincare:c2635c54-3c21-44fe-bd0c-024fa907cd44" class="product-card"><div class="product-media"><img src="/api/photo/5365f3a89204267bd418d2d6" alt="كريم معالج للتجاعيد " loading="lazy" decoding="async"></div><div class="product-info"><p class="product-brand">Peter Thomas Roth Peptide Skinjection™ Moisture Infusion Cream 50 ml / 1.7 fl oz</p><h3 class="product-name">كريم معالج للتجاعيد </h3><div class="product-price"><span class="price-now">₪180.0</span></div></div></a></div></section>
+<section id="initial-products" class="section" aria-busy="true"><p class="text-center">لحظات ونحضّر لكِ أحدث المنتجات والأسعار…</p></section>
     </main>
 
     <div id="product-modal" class="hidden" role="dialog" aria-modal="true" aria-label="تفاصيل المنتج">
@@ -1327,6 +1330,58 @@
       templateId: 'template_vavvxop',
       publicKey: '2nzPj2ekNkGugeeOM'
     };
+    let newYearSale = globalThis.NewYearSale || null;
+    let saleClockOffset = 0;
+    let lastSalePhase = null;
+    let saleClockStarted = false;
+    const saleNow = () => Date.now() + saleClockOffset;
+
+    function syncSaleTheme() {
+      if (!newYearSale) return;
+      const state = newYearSale.saleState(saleNow());
+      document.querySelectorAll('[data-sale-percent]').forEach(el => { el.textContent = state.percent || '0'; });
+      document.querySelectorAll('[data-sale-label]').forEach(el => { el.textContent = state.active ? 'خصم رأس السنة على كل المنتجات' : 'أهلاً بالسنة الجديدة'; });
+      document.querySelectorAll('[data-sale-announcement]').forEach(el => { el.textContent = state.active ? `خصم ${state.percent}% على كل المنتجات · تلقائياً وبدون كود` : 'أهلاً 2027 · اكتشفي كل المنتجات'; });
+      document.querySelectorAll('[data-sale-countdown-label]').forEach(el => { el.textContent = state.active ? (state.percent === 10 ? 'ينتهي احتفال الخصومات خلال' : 'الخصم يقل بعد') : 'انتهت خصومات رأس السنة'; });
+      const seconds = state.nextChangeAt ? Math.max(0, Math.ceil((state.nextChangeAt - saleNow()) / 1000)) : 0;
+      const hours = String(Math.floor(seconds / 3600)).padStart(2, '0');
+      const minutes = String(Math.floor(seconds % 3600 / 60)).padStart(2, '0');
+      const secs = String(seconds % 60).padStart(2, '0');
+      document.querySelectorAll('[data-sale-countdown]').forEach(el => { el.textContent = state.active ? `${hours} : ${minutes} : ${secs}` : '00 : 00 : 00'; });
+      document.querySelectorAll('[data-sale-next]').forEach(el => { el.textContent = state.active ? (state.percent === 15 ? 'المرحلة التالية: خصم 13%' : state.percent === 13 ? 'المرحلة التالية: خصم 10%' : 'حتى منتصف ليلة رأس السنة · بتوقيت فلسطين') : 'تسوقي أحدث المنتجات'; });
+      document.querySelectorAll('[data-sale-phase]').forEach(el => { el.classList.toggle('is-current', Number(el.dataset.salePhase) === state.percent); });
+      if (lastSalePhase !== state.cacheKey && productsLoaded) {
+        Object.values(products).flat().forEach(product => Object.assign(product, newYearSale.applyNewYearSale(product, saleNow())));
+        cart.forEach(item => Object.assign(item.product, newYearSale.applyNewYearSale(item.product, saleNow())));
+        if (lastSalePhase !== null) {
+          const checkout = document.getElementById('checkout-form');
+          if (checkout) {
+            updateCheckoutTotal();
+            const notice = document.getElementById('sale-price-update');
+            if (notice) { notice.textContent = 'تغيّرت مرحلة العرض. راجعي الأسعار والإجمالي المحدّث قبل تأكيد الطلب.'; notice.classList.remove('hidden'); }
+            document.querySelectorAll('[data-checkout-product]').forEach(el => {
+              const item = cart.find(item => String(item.productId) === el.dataset.checkoutProduct);
+              if (item) el.textContent = `₪${(item.product.price * Number(el.dataset.quantity)).toFixed(2)}`;
+            });
+          } else renderPage();
+          const modal = document.getElementById('product-modal');
+          if (modal && !modal.classList.contains('hidden')) requestCloseProductModal();
+          // Preserve customer input; submitting checkout checks fresh server prices again.
+        }
+        lastSalePhase = state.cacheKey;
+      }
+    }
+    function startSaleClock() {
+      if (saleClockStarted) return;
+      saleClockStarted = true;
+      syncSaleTheme();
+      setInterval(syncSaleTheme, 1000);
+      document.addEventListener('visibilitychange', syncSaleTheme);
+    }
+    function updateProductPricing(product, fresh) {
+      for (const key of ['price', 'original_price', 'discount_pct', 'on_sale', 'sale_base', 'sale_campaign']) product[key] = fresh[key];
+    }
+
     async function apiGet(path, timeoutMs = 20000) {
       const res = await fetch(path, { signal: AbortSignal.timeout(timeoutMs) });
       if (!res.ok) {
@@ -1334,7 +1389,14 @@
         err.status = res.status;
         throw err;
       }
-      return res.json();
+      const serverClock = res.headers?.get('X-Server-Time');
+      const serverTime = serverClock ? Number(serverClock) : Date.parse(res.headers?.get('Date'));
+      if (Number.isFinite(serverTime)) saleClockOffset = serverTime - Date.now();
+      const data = await res.json();
+      if (newYearSale && path.startsWith('/api/products')) {
+        return Array.isArray(data) ? data.map(p => newYearSale.applyNewYearSale(p, saleNow())) : newYearSale.applyNewYearSale(data, saleNow());
+      }
+      return data;
     }
     const getProducts = () => apiGet('/api/products');
     async function readCatalogueProduct(id) {
@@ -1365,7 +1427,7 @@
     const FREE_GIFT = { threshold: 600, name: 'حقيبة Huda Beauty Tote', worth: 100 };
 
     function cartSubtotal() {
-      return cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0);
+      return Math.round(cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0) * 100) / 100;
     }
 
     function freeGiftImage() {
@@ -1429,7 +1491,11 @@
 
     async function fetchProducts(source = getProducts()) {
       try {
-        const data = await source;
+        const rulesReady = (async () => {
+          newYearSale = globalThis.NewYearSale || await import('./new-year-sale.mjs');
+          if (typeof syncSaleTheme === 'function') syncSaleTheme();
+        })();
+        const [data] = await Promise.all([source, rulesReady]);
 
         if (!Array.isArray(data)) throw new Error('Invalid product catalogue');
         {
@@ -1439,13 +1505,16 @@
 
           const { resolveCategory } = globalThis.BeautyCategories || await import('./category-rules.mjs');
 
-          data.forEach(p => {
+          data.forEach(raw => {
+            const p = newYearSale.applyNewYearSale(raw, typeof saleNow === 'function' ? saleNow() : Date.now());
             const key = resolveCategory(p);
             const target = newProducts[key] || newProducts.other;
             target.push({
               id: p.id,
               name: p.name,
               nameEn: p.nameEn,
+              sale_base: p.sale_base,
+              sale_campaign: p.sale_campaign,
               price: p.price,
               original_price: p.original_price || null,
               discount_pct: p.discount_pct || null,
@@ -1461,6 +1530,7 @@
           products = newProducts;
           selectedShades = {};
           productsLoaded = true;
+          if (typeof syncSaleTheme === 'function') syncSaleTheme();
         }
       } catch (err) {
         console.error('Error fetching products:', err);
@@ -1919,7 +1989,7 @@
           return;
         }
         product.stock = fresh.stock ?? null;
-        product.price = fresh.price;
+        updateProductPricing(product, fresh);
         product.shades = shoppingShades(fresh).map(shade => ({ ...product.shades.find(old => old.id === shade.id), ...shade, image: product.shades.find(old => old.id === shade.id)?.image || shade.image }));
         delete selectedShades[productId];
       } catch (error) {
@@ -2649,10 +2719,10 @@
           ${winterItems.length ? `
             <section class="winter-band">
               <div class="winter-band-text">
-                <p class="eyebrow">Winter Beauty</p>
-                <h2>إطلالات الشتاء <em>بدرجات دافئة</em></h2>
-                <p>اختاري درجات التوت والأحمر، وأضيفي لمسة ذهبية لإطلالات الشتاء وأمسياته الباردة.</p>
-                <button class="btn btn-plum btn-lg" onclick="shopWinterPicks()">تسوقي مختارات الشتاء</button>
+                <p class="eyebrow">New Year, New Glow</p>
+                <h2>إطلالات رأس السنة <em>بلمسة ذهبية</em></h2>
+                <p>عام جديد يستحق لمعة جديدة. اكتشفي إطلالات الاحتفال بأسعار أجمل على كل المنتجات.</p>
+                <button class="btn btn-plum btn-lg" onclick="shopWinterPicks()">تسوقي مختارات الاحتفال</button>
               </div>
               <div class="winter-band-art" aria-hidden="true">
                 <span class="ring"></span>
@@ -2663,23 +2733,23 @@
                 </svg>
               </div>
             </section>
-            ${renderCarouselSection('winter-carousel', 'The Winter Edit', 'مختارات الشتاء', winterItems, viewAll('all'), 'winter-picks')}` : ''}
+            ${renderCarouselSection('winter-carousel', 'The Celebration Edit', 'مختارات الاحتفال', winterItems, viewAll('all'), 'winter-picks')}` : ''}
 
           <section class="section">
             <div class="section-head">
-              <div><p class="eyebrow">Winter Beauty Routine</p><h2>روتين المكياج والعناية في الشتاء</h2></div>
+              <div><p class="eyebrow">New Year Beauty Ritual</p><h2>جهّزي إطلالتكِ للسنة الجديدة</h2></div>
             </div>
             <div class="routine-grid">
               <button class="routine-card c1" onclick="navigateTo('skincare')">
                 <span class="routine-art" aria-hidden="true"><img class="routine-photo" src="routine-face.webp" alt="" width="800" height="630" loading="lazy" decoding="async"></span>
                 <h3>بشرة مرطّبة ومشرقة</h3>
-                <p>ابدئي بترطيب البشرة ولمسة إشراقة لأيام الشتاء.</p>
+                <p>ابدئي بترطيب البشرة ولمسة إشراقة لاحتفالات السنة الجديدة.</p>
                 <span class="promo-cta">تسوقي العناية بالبشرة</span>
               </button>
               <button class="routine-card c2" onclick="navigateTo('eyes')">
                 <span class="routine-art" aria-hidden="true"><img class="routine-photo" src="slide-photo-18.webp" alt="" width="560" height="627" loading="lazy" decoding="async"></span>
                 <h3>عيون بلمعة ذهبية</h3>
-                <p>درجات شامبانيا وذهبي وبني لأمسيات الشتاء.</p>
+                <p>درجات شامبانيا وذهبي وبني لليلة رأس السنة.</p>
                 <span class="promo-cta">تسوقي العيون</span>
               </button>
               <button class="routine-card c3" onclick="navigateTo('lips')">
@@ -2698,8 +2768,8 @@
                 ${promoImg('lips')}
                 <span class="promo-text">
                   <span class="eyebrow">The Lip Edit</span>
-                  <h3>ألوان شفاه الشتاء</h3>
-                  <p>درجات التوت والموف والوردي لإطلالات الشتاء.</p>
+                  <h3>ألوان شفاه الاحتفال</h3>
+                  <p>درجات التوت والموف والوردي لإطلالات رأس السنة.</p>
                   <span class="promo-cta">تسوقي الشفاه</span>
                 </span>
               </button>
@@ -2764,7 +2834,7 @@
     }
 
     function renderCartPage() {
-      const subtotal = cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0);
+      const subtotal = Math.round(cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0) * 100) / 100;
       const itemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
       if (cart.length === 0) {
@@ -2792,7 +2862,7 @@
             <div>
               ${renderGiftProgress(subtotal)}
               ${cart.map((item, index) => {
-                const lineTotal = item.product.price * item.quantity;
+                const lineTotal = Math.round(item.product.price * item.quantity * 100) / 100;
                 const saved = item.product.on_sale && item.product.original_price
                   ? Math.round((item.product.original_price - item.product.price) * item.quantity) : 0;
                 const brand = detectBrand(item.product);
@@ -2844,12 +2914,13 @@
     }
 
     function updateCheckoutTotal() {
-      const subtotal = cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0);
+      const subtotal = Math.round(cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0) * 100) / 100;
       const deliveryEl = document.querySelector('input[name="delivery"]:checked');
       const deliveryPrice = deliveryEl ? parseInt(deliveryEl.value || '0') : 0;
       const giftBoxEl = document.getElementById('gift-box-checkbox');
       const giftBoxPrice = (giftBoxEl && giftBoxEl.checked) ? GIFT_BOX_PRICE : 0;
       const total = Math.round((subtotal + deliveryPrice + giftBoxPrice) * 100) / 100;
+      document.querySelectorAll('[data-checkout-subtotal]').forEach(el => { el.textContent = `₪${subtotal.toFixed(2)}`; });
       const deliveryCostEl = document.getElementById('checkout-delivery-cost');
       const totalEl = document.getElementById('checkout-total-cost');
       const giftBoxRow = document.getElementById('checkout-giftbox-row');
@@ -2859,7 +2930,7 @@
     }
 
     function showCheckoutForm() {
-      const subtotal = cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0);
+      const subtotal = Math.round(cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0) * 100) / 100;
       const deliveryPrice = DELIVERY_OPTIONS[0].price;
       const total = Math.round((subtotal + deliveryPrice) * 100) / 100;
 
@@ -2897,6 +2968,7 @@
           </header>
           <div class="checkout-layout">
             <form id="checkout-form" onsubmit="handleCheckout(event)">
+              <p id="sale-price-update" class="hidden" role="status"></p>
               <section class="form-section">
                 <h2 class="form-section-title"><span class="step-num">1</span>بيانات التوصيل</h2>
                 <div class="field-group">
@@ -2973,7 +3045,7 @@
               <section class="form-section">
                 <h2 class="form-section-title"><span class="step-num">4</span>المراجعة والتأكيد</h2>
                 <div class="totals-box">
-                  <div class="summary-row"><span>المجموع الفرعي</span><strong>₪${subtotal}</strong></div>
+                  <div class="summary-row"><span>المجموع الفرعي</span><strong data-checkout-subtotal>₪${subtotal}</strong></div>
                   <div class="summary-row"><span>التوصيل</span><strong id="checkout-delivery-cost">${deliveryPrice === 0 ? 'مجاني' : `₪${deliveryPrice}`}</strong></div>
                   <div id="checkout-giftbox-row" class="summary-row" style="display:none;"><span>تغليف هدية</span><strong id="checkout-giftbox-cost">+₪${GIFT_BOX_PRICE}</strong></div>
                   ${subtotal >= FREE_GIFT.threshold ? `<div class="summary-row"><span>هدية: ${FREE_GIFT.name}</span><strong style="color:var(--success)">مجاناً</strong></div>` : ''}
@@ -2995,10 +3067,10 @@
                       <span class="checkout-item-qty">${item.quantity}</span>
                     </div>
                     <p class="checkout-item-name">${escapeHtml(item.product.name)}<span>${escapeHtml(item.shade.name)}</span></p>
-                    <strong>₪${item.product.price * item.quantity}</strong>
+                    <strong data-checkout-product="${escapeHtml(item.productId)}" data-quantity="${item.quantity}">₪${(item.product.price * item.quantity).toFixed(2)}</strong>
                   </div>`).join('')}
               </div>
-              <div class="summary-row"><span>المجموع الفرعي</span><strong>₪${subtotal}</strong></div>
+              <div class="summary-row"><span>المجموع الفرعي</span><strong data-checkout-subtotal>₪${subtotal}</strong></div>
               ${renderGiftProgress(subtotal)}
               ${renderSummaryTrust()}
             </aside>
@@ -3074,7 +3146,7 @@
             return;
           }
           if (Number(product.price) !== Number(item.product.price)) {
-            item.product.price = product.price;
+            updateProductPricing(item.product, product);
             fail('تغيّر سعر منتج، يرجى مراجعة الإجمالي الجديد');
             showCheckoutForm();
             return;
@@ -3090,7 +3162,7 @@
       const giftBoxEl = document.getElementById('gift-box-checkbox');
       const giftBoxSelected = !!(giftBoxEl && giftBoxEl.checked);
       const giftBoxPrice = giftBoxSelected ? GIFT_BOX_PRICE : 0;
-      const subtotal = cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0);
+      const subtotal = Math.round(cart.reduce((sum, item) => sum + (item.product.price * item.quantity), 0) * 100) / 100;
       const total = Math.round((subtotal + deliveryPrice + giftBoxPrice) * 100) / 100;
 
       if (!cart || cart.length === 0) {
@@ -3625,6 +3697,7 @@
       // Inventory must come from the live database, never a saved snapshot.
       await fetchProducts();
       if (productsLoaded) _applyPage(_resolveInitialPage());
+      if (typeof startSaleClock === 'function') startSaleClock();
     }
 
     function loadEmailJS() {
@@ -3668,6 +3741,7 @@
     // ══ HERO SLIDESHOW ══
     (function() {
       const TOTAL = document.querySelectorAll('.hero-slide').length;
+      if (!TOTAL) return;
       let current = 0, paused = false, timer = null;
       const DELAY = 8000;
       const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");

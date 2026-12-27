@@ -1,3 +1,4 @@
+import { applyNewYearSale } from '../../new-year-sale.mjs';
 import { documentName, firestore, fromDocument, toFields } from '../_lib/firestore.js';
 import { versionWrite } from '../_lib/catalogue.js';
 
@@ -60,7 +61,7 @@ function effectiveStock(product, shade) {
   return Number.isFinite(n) ? n : null;
 }
 
-export function priceOrder(order, products) {
+export function priceOrder(order, products, now = Date.now()) {
   const lines = [];
   const remaining = new Map();
   for (const item of order.items) {
@@ -69,7 +70,8 @@ export function priceOrder(order, products) {
     const shades = Array.isArray(product.shades) ? product.shades : [];
     const shade = shades.find(s => String(s?.id) === item.shadeId);
     if (shades.length && !shade) throw new OrderError('stock', 'Unknown shade', 409);
-    const price = Number(product.price);
+    const pricedProduct = applyNewYearSale(product, now);
+    const price = Number(pricedProduct.price);
     if (!Number.isFinite(price) || money(item.price) !== money(price)) {
       throw new OrderError('pricing', 'Order does not match expected pricing', 409);
     }
@@ -78,7 +80,8 @@ export function priceOrder(order, products) {
     if (available === null || available < item.quantity) throw new OrderError('stock', 'Insufficient stock', 409);
     remaining.set(key, available - item.quantity);
     lines.push({ id: item.productId, shade_id: shade ? item.shadeId : '', name: product.name || '',
-      shade: shade?.name || 'الأساسي', quantity: item.quantity, price });
+      shade: shade?.name || 'الأساسي', quantity: item.quantity, price,
+      ...(pricedProduct.sale_campaign ? { discount_pct: pricedProduct.discount_pct, price_before_discount: pricedProduct.original_price, campaign: pricedProduct.sale_campaign.id } : {}) });
   }
   const subtotal = money(lines.reduce((sum, line) => sum + line.price * line.quantity, 0));
   const giftBoxPrice = order.giftBox ? GIFT_BOX_PRICE : 0;
